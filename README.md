@@ -30,9 +30,5 @@ Future goals:
  <li>  Update the bms ic to a newer BQ79654</li>
  <li>  Add stackable funcionality</li>
 </ul>
-  
-  
-  
 
-
-
+<img src="bmspic.png" alt="Carring BMS picture">
